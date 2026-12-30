@@ -1,5 +1,1 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-<url><loc>https://farreiran.org/</loc><xhtml:link rel="alternate" hreflang="fa" href="https://farreiran.org/"/><xhtml:link rel="alternate" hreflang="en" href="https://farreiran.org/en/"/></url>
-<url><loc>https://farreiran.org/en/</loc><xhtml:link rel="alternate" hreflang="fa" href="https://farreiran.org/"/><xhtml:link rel="alternate" hreflang="en" href="https://farreiran.org/en/"/></url>
-</urlset>
+<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://farreiran.org/</loc></url><url><loc>https://farreiran.org/fa.html</loc></url></urlset>
